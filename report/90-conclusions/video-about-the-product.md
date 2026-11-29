@@ -1,52 +1,44 @@
-
 # Video About the Product
 
-El video *About the Product* presenta la propuesta de Nexa mediante una demostración de las aplicaciones móviles que forman parte de la solución. Esta primera versión audiovisual corresponde al Avance 2 (AV2) del curso Aplicaciones para Dispositivos Móviles.
+El video *About the Product* presenta la propuesta de valor de Nexa, una solución digital que conecta a empresas distribuidoras y compradores empresariales mediante dos aplicaciones móviles complementarias: Nexa Operations Mobile y Nexa Buyer Mobile.
 
-La presentación permite conocer las interfaces de Nexa Operations Mobile y Nexa Buyer Mobile, dos aplicaciones orientadas a necesidades diferentes dentro de los procesos comerciales y operativos de empresas B2B. Ambas mantienen una identidad visual compartida y ofrecen recorridos adaptados a sus respectivos usuarios.
-
-El material audiovisual complementa la documentación de implementación del Capítulo IV y permite observar algunas de las funcionalidades disponibles en las versiones presentadas.
+La presentación utiliza un formato audiovisual sin narración, compuesto por mensajes breves, recursos gráficos e interfaces de las aplicaciones. Su propósito es comunicar las principales funcionalidades del producto y su utilidad dentro de las actividades de distribución y abastecimiento de mercadería.
 
 ## Contenido del video
 
-El video comienza con Nexa Operations Mobile, aplicación nativa Android desarrollada con Kotlin y Jetpack Compose. Inicialmente se presenta su pantalla de bienvenida y el formulario de inicio de sesión.
+La presentación comienza introduciendo Nexa y sus dos aplicaciones móviles, diferenciando las necesidades del personal de almacén de aquellas relacionadas con el abastecimiento de establecimientos comerciales.
 
-Posteriormente, se muestra la pantalla principal correspondiente al área de almacén, donde se encuentran opciones relacionadas con la consulta de inventario y la identificación de productos. La navegación permite visualizar cómo se organiza la información para apoyar las actividades del personal operativo.
+En Nexa Operations Mobile se presenta la pantalla principal de almacén, destacando la consulta de lotes en stock, las preparaciones pendientes y la identificación de existencias retenidas y vencidas. También se muestran los accesos rápidos para registrar llegadas de mercadería y preparar pedidos, así como las opciones de identificación de productos mediante la cámara del dispositivo móvil o la búsqueda manual.
 
-En la segunda parte se presenta Nexa Buyer Mobile, aplicación multiplataforma desarrollada con Flutter y Dart, orientada a compradores empresariales. La demostración incluye las pantallas de bienvenida, inicio de sesión y navegación principal.
+En Nexa Buyer Mobile se presenta el catálogo de productos del proveedor, destacando las opciones de búsqueda por producto, marca o SKU y los filtros por marca y categoría. Asimismo, se muestra la consulta de precios, disponibilidad y características de los productos antes de iniciar una solicitud de compra.
 
-También se presenta el catálogo de productos, donde el comprador puede consultar información comercial, identificar productos y revisar los datos de disponibilidad mostrados por la aplicación. Finalmente, se observa el acceso a la sección de pedidos y otros elementos de navegación de la experiencia Buyer.
+La presentación reúne ambas aplicaciones mediante el mensaje «Conectamos a distribuidores y compradores», sintetizando la propuesta de valor de Nexa.
 
-Las escenas corresponden a funcionalidades e interfaces mostradas durante la grabación. La presencia de una pantalla no implica que todos los procesos comerciales u operativos estén completamente disponibles o hayan superado una validación integral.
+Finalmente, el video incorpora opiniones positivas de los seis participantes de las entrevistas de validación, presentadas mediante mensajes de texto que complementan la exposición de las funcionalidades del producto.
 
-*Secuencias principales del video About the Product.*
+*Contenido presentado en el video About the Product.*
 
-| Secuencia | Aplicación | Contenido presentado |
-| --- | --- | --- |
-| Presentación inicial | Operations Mobile | Pantalla de bienvenida e inicio de sesión. |
-| Navegación operativa | Operations Mobile | Vista principal de almacén, inventario e identificación de productos. |
-| Presentación del comprador | Buyer Mobile | Pantalla de bienvenida, inicio de sesión y navegación principal. |
-| Consulta comercial | Buyer Mobile | Catálogo, información de productos y disponibilidad mostrada en pantalla. |
-| Navegación de pedidos | Buyer Mobile | Acceso a la sección de pedidos. |
+| Aplicación | Funcionalidades presentadas |
+| :--- | :--- |
+| Nexa Operations Mobile | Consulta de existencias, identificación de productos mediante escaneo o búsqueda manual, registro de llegada de mercadería y preparación de pedidos. |
+| Nexa Buyer Mobile | Exploración del catálogo, búsqueda de productos, filtros por marca y categoría, consulta de precios y disponibilidad, y acceso a la creación de solicitudes de compra. |
 
 ## Evidencia audiovisual y publicación
 
-La primera versión del video está publicada en YouTube y permite consultar los recorridos presentados durante el AV2.
+El video se encuentra publicado en Microsoft Stream mediante OneDrive.
 
-Como referencia visual se incluye una captura existente de Nexa Buyer Mobile correspondiente a las evidencias de Sprint 3. La imagen muestra una de las interfaces incluidas en la presentación audiovisual y complementa el enlace al video.
+*Publicación del video About the Product.*
 
-*Vista del catálogo de productos de Nexa Buyer Mobile.*
+![Publicación del video About the Product en Microsoft Stream](../assets/chapter-4/about-the-product-video.png)
 
-![Catálogo de productos de Nexa Buyer Mobile](../assets/chapter-4/sprint-3/buyer-catalog-screen.jpeg)
+*Información del registro audiovisual de presentación del producto.*
 
-*Figura. Captura de la interfaz del catálogo de Nexa Buyer Mobile, utilizada como referencia visual de una de las funcionalidades presentadas en el video About the Product.*
-
-**Información del video:**
-
-- **Entrega:** AV2 — Primera versión de About the Product.
-- **Duración:** 02:12.
-- **Enlace:** [Ver video en YouTube](https://www.youtube.com/shorts/G2eSdN8vkjY).
-
-El video presenta una aproximación visual a las aplicaciones Nexa Operations Mobile y Nexa Buyer Mobile, mostrando sus interfaces y algunos recorridos representativos.
-
-Esta evidencia complementa las capturas, pruebas y registros de implementación del informe. Su propósito es comunicar las características del producto mediante una presentación audiovisual, sin sustituir las pruebas funcionales ni las sesiones de validación con participantes de los segmentos objetivo.
+| Campo | Información |
+| :--- | :--- |
+| Nombre del archivo | `upc-pre-202620-1acc0238-4949-nexa-team-about-the-product-tb2.mp4` |
+| Tipo de contenido | Presentación audiovisual del producto |
+| Aplicaciones presentadas | Nexa Operations Mobile y Nexa Buyer Mobile |
+| Formato | MP4, orientación horizontal, sin narración |
+| Fecha de publicación | `2026-11-29` |
+| Duración | `01:05` |
+| URL de OneDrive | [Upc-Pre-202620-1Acc0238-4949-Nexa-Team-About-the-Product-Tb2](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202414345_upc_edu_pe/IQAGo87uWzycQ4dSTyz0ujyZAQgHHvEGAewFTP1vsZNiTc0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=89Pdte) |

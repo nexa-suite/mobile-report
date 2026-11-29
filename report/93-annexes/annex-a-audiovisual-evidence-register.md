@@ -105,3 +105,42 @@ El video consolidado de App Validation registra seis entrevistas realizadas con 
 | Fabian Sandoval Cueto | B2B Buyers | `2026-11-28` | `00:56:03` | `01:04:46` | `08:43` | [Captura](../assets/chapter-4/validation/tb2-val-06-fabian.png) |
 
 *Nota.* Las marcas de tiempo corresponden a la ubicación de cada entrevista dentro del video consolidado.
+
+### Video About the Product
+
+El video About the Product presenta la propuesta de valor de Nexa mediante una composición audiovisual que incluye las interfaces y principales funcionalidades de Nexa Operations Mobile y Nexa Buyer Mobile, complementada con opiniones de los participantes de las entrevistas de validación.
+
+*Registro audiovisual de presentación del producto.*
+
+| Campo | Registro |
+| :--- | :--- |
+| Nombre del archivo | `upc-pre-202620-1acc0238-4949-nexa-team-about-the-product-tb2.mp4` |
+| Aplicaciones presentadas | Nexa Operations Mobile y Nexa Buyer Mobile |
+| Formato | MP4, orientación horizontal, sin narración |
+| Fecha de publicación | `2026-11-29` |
+| Duración | `01:05` |
+| URL de OneDrive | [Video About the Product](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202414345_upc_edu_pe/IQAGo87uWzycQ4dSTyz0ujyZAQgHHvEGAewFTP1vsZNiTc0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=89Pdte) |
+
+*Publicación del video About the Product en Microsoft Stream.*
+
+![Video About the Product publicado en Microsoft Stream](../assets/chapter-4/about-the-product-video.png)
+
+### Video About the Team
+
+El video About the Team registra la participación de los cinco integrantes de nexa-team, quienes presentan sus contribuciones individuales, conocimientos adquiridos e intereses profesionales. La grabación incluye una retrospectiva grupal sobre la evolución del proyecto, el trabajo colaborativo, los retos técnicos y los principales aprendizajes obtenidos durante el desarrollo de Nexa.
+
+*Registro audiovisual de presentación y retrospectiva del equipo.*
+
+| Campo | Registro |
+| :--- | :--- |
+| Nombre del archivo | `upc-pre-202620-1acc0238-4949-nexa-team-about-the-team-tb2.mp4` |
+| Participantes | 5 integrantes de nexa-team |
+| Contenido | Presentación individual y Group Retrospective |
+| Formato | MP4, orientación horizontal |
+| Fecha de publicación | `2026-11-29` |
+| Duración | `09:27` |
+| URL de OneDrive | [Video About the Team](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202414345_upc_edu_pe/IQDcPRvVfkHwS6VEZi3JZtPGARuBVilPwlmdDfGUKRL_HD4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=pfl35q) |
+
+*Publicación del video About the Team en Microsoft Stream.*
+
+![Video About the Team publicado en Microsoft Stream](../assets/chapter-4/about-the-team-video.png)

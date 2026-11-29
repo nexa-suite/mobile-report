@@ -178,7 +178,7 @@ La colaboración se desarrolló mediante las ramas de trabajo del repositorio Ne
 
 *Participación de los integrantes de nexa-team en Nexa Mobile Report durante TB2*
 
-![GitHub Contributors de Nexa Mobile Report durante TB2](../assets/front-matter/collaboration/github-contributors-tb2.png)
+![GitHub Contributors de Nexa Mobile Report durante TB2](../assets/chapter-4/sprint-4/11-github-mobile-contributors-24-oct-al-21-nov.png)
 
 *Nota.* Vista Contributors de GitHub correspondiente a TB2. Los indicadores permiten identificar la participación registrada de los integrantes mediante sus contribuciones al repositorio.
 
@@ -186,15 +186,14 @@ La colaboración se desarrolló mediante las ramas de trabajo del repositorio Ne
 
 *Actividad colaborativa del repositorio Nexa Mobile Report durante TB2*
 
-![GitHub Pulse de Nexa Mobile Report durante TB2](../assets/front-matter/collaboration/github-pulse-tb2.png)
-
+![GitHub Pulse de Nexa Mobile Report durante TB2](../assets/chapter-4/sprint-4/10-github-mobile-pulse-18-al-25-nov.png)
 *Nota.* Vista GitHub Pulse correspondiente al periodo de TB2, en la que se presenta la actividad del repositorio y las modificaciones registradas durante el intervalo seleccionado.
 
 **Figura**
 
 *Historial de commits de Nexa Mobile Report durante TB2*
 
-![Historial de commits de Nexa Mobile Report durante TB2](../assets/front-matter/collaboration/github-commit-history-tb2.png)
+![Historial de commits de Nexa Mobile Report durante TB2](../assets/chapter-4/sprint-4/12-github-mobile-commits-main.png)
 
 *Nota.* Historial de commits correspondiente a TB2. Permite identificar la autoría, las fechas y las modificaciones registradas durante la elaboración del informe.
 
